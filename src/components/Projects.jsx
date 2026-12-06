@@ -52,7 +52,7 @@ export default function Projects() {
             delay: 2500,
             disableOnInteraction: false,
           }}
-          navigation={true}
+          navigation={{ addIcons: false }}
           breakpoints={{
             640: {
               slidesPerView: 1,
